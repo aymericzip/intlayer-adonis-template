@@ -10,11 +10,11 @@
   },
   "dependencies": {
     "@adonisjs/core": "6.19.3",
-    "adonis-intlayer": "latest",
-    "intlayer": "latest"
+    "adonis-intlayer": "canary",
+    "intlayer": "canary"
   },
   "devDependencies": {
-    "@types/node": "26.1.0",
-    "typescript": "6.0.3"
+    "@types/node": "^26",
+    "typescript": "7.1.2"
   }
 }
